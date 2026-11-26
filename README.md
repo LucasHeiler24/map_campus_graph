@@ -1,4 +1,4 @@
-# 🗺️ Campus Route System (`routes_system`)
+# 🗺️ Projeto Map Campus System
 
 > Projeto acadêmico desenvolvido em **Linguagem C** com foco no estudo e aplicação de **Teoria de Grafos**.
 
